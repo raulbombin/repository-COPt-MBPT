@@ -1,0 +1,138 @@
+# Nonadiabatic vibrational dynamics of CO on Pt(111) — figure data and scripts
+
+Data and Python scripts that reproduce the figures of
+
+> R. Bombín, I. Fernández Tena, J. I. Juaristi, and M. Alducin,
+> *Nonadiabatic vibrational dynamics of CO on Pt(111) studied with first-principles many-body perturbation theory*.
+
+Reference numbers in brackets, e.g. [24], refer to the reference list of the paper.
+
+## Requirements and usage
+
+Python 3 with `numpy` and `matplotlib`. Each script can be run from any folder:
+
+```bash
+python fig_phonon_dos.py
+```
+
+The figures are written to `figures/`.
+
+## Repository layout
+
+```
+.
+├── common.py                  shared paths, data loading and plot style
+├── fig_*.py                   one script per figure (see below)
+├── data-simulations/          simulation outputs
+│   ├── phonons/
+│   ├── bandstructure/
+│   ├── IS_thermal_{vertex,novertex}/
+│   ├── ES_thermal_{vertex,novertex}/
+│   ├── IS_laser_F{040,080,130}_{vertex,novertex}/
+│   └── IS_TeTl_map_vertex/
+├── data-exps/                 experimental data
+└── figures/                   created by the scripts
+```
+
+## Scripts
+
+| Figure | Script | Output | Content |
+|---|---|---|---|
+| Fig. 1 | `fig_phonon_dos.py` | `phonondos.pdf` | Phonon DOS with its CO projection, and Eliashberg function |
+| Fig. 2 | `fig_thermal_IS.py` | `COPt111-heat.pdf` | Temperature dependence of the IS mode frequency shift and linewidth |
+| Fig. 3 | `fig_thermal_ES.py` | `COPt111-heatES.pdf` | Temperature dependence of the ES mode frequency shift and linewidth |
+| Fig. 4 | `fig_panel_comparison_exp.py` | `panel-comparison-exp-COPt111.pdf` | Transient IS changes after the laser pulse, theory vs. experiment |
+| Fig. 5 | `fig_panel_theo.py` | `panel-THEO-COPt111.pdf` | Transient IS changes split into first-order NC and EMPPC terms |
+| Fig. 6 | `fig_TeTl.py` | `COPt111-TeTl.pdf` | NC and EMPPC contributions to the IS mode as a function of Te, for several Tl |
+| Fig. 7 | `fig_bandstructure.py` | `bandstructure-COPt.pdf` | Electronic DOS and band structure with CO character |
+
+`common.py` is imported by all scripts. It defines the data paths, the phonon modes included in the EMPPC sum (`EMPPC_MODES`: modes 8–11 and 13–60), the function that reads and sums the simulation outputs, and the plot style.
+
+## Experimental data (`data-exps/`)
+
+The first column is the time delay (ps) for the pump-probe data and the temperature (K) for the thermal data. The second column is the IS or ES frequency or linewidth (cm⁻¹). For the frequency, the scripts plot the change with respect to the first point of each file.
+
+| File | Quantity | Conditions | Reference | Used in |
+|---|---|---|---|---|
+| `inoue-FS-30-40Jm2.dat` | IS frequency vs. time | F = 40 J/m² | Inoue *et al.* [25] | Fig. 4 |
+| `inoue-FS-50-80Jm2.dat` | IS frequency vs. time | F = 80 J/m² | Inoue *et al.* [25] | Fig. 4 |
+| `inoue-FS-90-130Jm2.dat` | IS frequency vs. time | F = 130 J/m² | Inoue *et al.* [25] | Fig. 4 |
+| `watanabe-FS-40Jm2.dat` | IS frequency vs. time | F = 40 J/m² | Watanabe *et al.* [24] | Fig. 4 |
+| `Watanabe-FS-80Jm2.dat` | IS frequency vs. time | F = 80 J/m² | Watanabe *et al.* [24] | Fig. 4 |
+| `Watanabe-FS-130Jm2.dat` | IS frequency vs. time | F = 130 J/m² | Watanabe *et al.* [24] | Fig. 4 |
+| `watanabe-LW-40Jm2.dat` | IS linewidth vs. time | F = 40 J/m² | Watanabe *et al.* [24] | Fig. 4 |
+| `watanabe-LW-80Jm2.dat` | IS linewidth vs. time | F = 80 J/m² | Watanabe *et al.* [24] | Fig. 4 |
+| `watanabe-LW-130Jm2.dat` | IS linewidth vs. time | F = 130 J/m² | Watanabe *et al.* [24] | Fig. 4 |
+| `Exp-IS-FS-Schweizer-0.50ML.dat` | IS frequency vs. T | θ = 0.50 ML | Schweizer *et al.* [11] | Fig. 2 |
+| `Exp-IS-LW-Schweizer-0.50ML.dat` | IS linewidth vs. T | θ = 0.50 ML | Schweizer *et al.* [11] | Fig. 2 |
+| `Exp-IS-FS-Roeterdink-0.05ML.dat` | IS frequency vs. T | θ = 0.05 ML | Roeterdink *et al.* [16] | Fig. 2 |
+| `Exp-IS-FS-Roeterdink-0.20ML.dat` | IS frequency vs. T | θ = 0.20 ML | Roeterdink *et al.* [16] | Fig. 2 |
+| `Exp-IS-FS-Roeterdink-0.5ML.dat` | IS frequency vs. T | θ = 0.50 ML | Roeterdink *et al.* [16] | Fig. 2 |
+| `Exp-IS-LW-Roeterdink-0.05ML.dat` | IS linewidth vs. T | θ = 0.05 ML | Roeterdink *et al.* [16] | Fig. 2 |
+| `Exp-IS-LW-Roeterdink-020ML.dat` | IS linewidth vs. T | θ = 0.20 ML | Roeterdink *et al.* [16] | Fig. 2 |
+| `Exp-ES-FS-Malik-0.19ML.dat` | ES frequency vs. T | θ = 0.19 ML | Malik and Trenary [27] | Fig. 3 |
+| `Exp-ES-LW-Malik-0.19ML.dat` | ES linewidth vs. T | θ = 0.19 ML | Malik and Trenary [27] | Fig. 3 |
+| `Exp-ES-FS-Hoge-0.25ML.dat` | ES frequency vs. T | θ = 0.25 ML | Hoge *et al.* [28] | Fig. 3 |
+| `Exp-ES-LW-Hoge-0.25ML.dat` | ES linewidth vs. T | θ = 0.25 ML | Hoge *et al.* [28] | Fig. 3 |
+
+The IS linewidth of Crossley and King [26] (θ = 0.50 ML) in Fig. 2 is a single point, (T, γ) = (325 K, 6 cm⁻¹), written directly in `fig_thermal_IS.py`.
+
+## Simulation outputs (`data-simulations/`)
+
+### `phonons/` and `bandstructure/`
+
+Outputs of Quantum ESPRESSO, used for Figs. 1 and 7.
+
+| File | Content |
+|---|---|
+| `phonons/COPt.phdos.01.100.000` | Total phonon DOS. Columns used: 0 energy (meV), 1 DOS |
+| `phonons/COPt.phdos_proj` | Projected phonon DOS (one header line). Column 0: energy (meV); columns 9, 10, 58–61 are summed for the CO projection |
+| `phonons/COPt.a2f.01.100.000-clean` | Eliashberg function. Columns used: 0 energy (meV), 2 α²F(ω) |
+| `bandstructure/bands.out` | Band energies along Γ–K–M–Γ (`bands.x` output) |
+| `bandstructure/projwfc.dat.projwfc_up` | Projections of the Kohn–Sham states on atomic orbitals (`projwfc.x` output) |
+| `bandstructure/dos.dat` | Electronic DOS |
+| `bandstructure/pdos.pdos_atm#*(C)_*`, `…(O)_*` | DOS projected on the C and O orbitals (`projwfc.x` output) |
+
+### Phonon self-energy calculations
+
+Each folder holds one calculation of the phonon self-energy of the mode under study:
+
+| Folder | Mode | Conditions | Vertex correction | Used in |
+|---|---|---|---|---|
+| `IS_thermal_novertex` | IS | Te = Tl = T | no | Fig. 2 |
+| `IS_thermal_vertex` | IS | Te = Tl = T | yes | Fig. 2 |
+| `ES_thermal_novertex` | ES | Te = Tl = T | no | Fig. 3 |
+| `ES_thermal_vertex` | ES | Te = Tl = T | yes | Fig. 3 |
+| `IS_laser_F040_novertex`, `IS_laser_F040_vertex` | IS | laser pulse, F = 40 J/m² | no / yes | Figs. 4, 5 |
+| `IS_laser_F080_novertex`, `IS_laser_F080_vertex` | IS | laser pulse, F = 80 J/m² | no / yes | Figs. 4, 5 |
+| `IS_laser_F130_novertex`, `IS_laser_F130_vertex` | IS | laser pulse, F = 130 J/m² | no / yes | Figs. 4, 5 |
+| `IS_TeTl_map_vertex` | IS | Te grid at Tl = 100, 200, …, 1300 K | yes | Fig. 6 |
+
+For the laser runs, Te(t) and Tl(t) are given by the two-temperature model of Appendix D of the paper.
+
+#### `results_first_order_muT.dat` — first-order (NC) term, Eq. (1)
+
+| Column | Content |
+|---|---|
+| 0 | Time (fs) |
+| 1 | Electronic temperature Te (K) |
+| 2 | Real part of the first-order self-energy. ×2 gives the frequency shift (cm⁻¹) |
+| 3 | Imaginary part of the first-order self-energy. ×(−4) gives the linewidth (cm⁻¹) |
+
+#### `modeNN.dat` — EMPPC term, Eq. (2), contribution of phonon mode NN
+
+`NN = 01 … 60` numbers the phonon modes of the slab. The EMPPC term is the sum over the modes listed in `EMPPC_MODES` in `common.py`.
+
+| Column | Content |
+|---|---|
+| 0 | Time (fs) |
+| 1 | Electronic temperature Te (K) |
+| 2 | Lattice temperature Tl (K) |
+| 3 | Real part of the contribution to the second-order self-energy. ×2 gives the frequency shift (cm⁻¹) |
+| 4 | Imaginary part of the contribution to the second-order self-energy. ×(−4) gives the linewidth (cm⁻¹) |
+
+In the thermal runs, Te = Tl = T and the time column is not used.
+
+#### `IS_TeTl_map_vertex/modesXX-YY_TlNNNNK.dat` — EMPPC term on a (Te, Tl) grid
+
+Each file holds the EMPPC term summed over phonon modes XX to YY, at fixed lattice temperature Tl = NNNN K, as a function of Te. The total EMPPC term at a given Tl is the sum of the five files `modes01-12`, `modes13-24`, `modes25-36`, `modes37-48` and `modes49-60` with that Tl. The columns are those of `modeNN.dat`, with column 1 (Te) as the variable. In `results_first_order_muT.dat` of this folder, column 1 is Te.
