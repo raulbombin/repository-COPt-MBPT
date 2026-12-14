@@ -1,0 +1,39 @@
+--
+&inputepw
+  prefix      = 'COPt'
+  outdir      = './'
+  dvscf_dir   = './save'
+
+  elph        = .true.
+  epbwrite    = .false.
+  epbread     = .false.
+  epwwrite    = .false.
+  epwread     = .true.
+  prtgkk      = .true.
+
+  wannierize  = .false.
+  nbndsub     = BAND
+
+  elecselfen  = .false. 
+  phonselfen  = .false.
+  a2f         = .false.
+
+  fsthick     = 100. ! eV
+  temps      = 0.075! Ki
+  nstemp     = 1
+  degaussw    = 0.1 ! eV
+
+  nkf1         = KKK
+  nkf2         = KKK
+  nkf3         = 1
+  nqf1         = QQQ
+  nqf2         = QQQ
+  nqf3         = 1
+
+  nk1         = 12
+  nk2         = 12
+  nk3         = 1
+  nq1         = 6
+  nq2         = 6
+  nq3         = 1
+ /

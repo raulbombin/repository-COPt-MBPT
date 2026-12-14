@@ -42,6 +42,7 @@ set_aps_style(10)
 fs = 13
 lw = 1
 ms = 1
+msexpt = 4
 colorexp = "green"
 lwexp = 1.0 * lw
 
@@ -54,19 +55,19 @@ plt.subplots_adjust(hspace=0.0, wspace=0.25)
 
 for a in ax:
     a.tick_params(left=True, right=True, bottom=True, top=True, labelsize=fs)
+    a.tick_params(which="both", direction="in")
 
-ax[0].set_yticks(np.arange(int(minfreq), maxfreq, step=2))
+ax[0].set_yticks(np.arange(minfreq + 0.5, maxfreq, step=2))
 ax[0].set_ylim(minfreq, maxfreq)
-ax[1].set_yticks(np.arange(0, int(maxwidth), step=2))
+ax[1].set_yticks(np.arange(0, maxwidth, step=2))
 ax[1].set_ylim(minwidth, maxwidth)
-ax[0].set_xticks(np.arange(tempmin, tempmax, 100))
 ax[1].set_xlim(tempmin, tempmax)
 
 ax[1].tick_params(labelbottom=True, labelsize=fs)
 ax[1].set_xlabel(r"T (K)", fontsize=fs)
 ax[0].tick_params(labelleft=True, labelsize=fs)
 ax[0].set_ylabel(r"$\Delta \omega$(cm$^{-1}$)", fontsize=fs)
-ax[1].set_ylabel(r"$\gamma$(cm$^{-1}$)", fontsize=fs)
+ax[1].set_ylabel(r"$ \gamma$(cm$^{-1}$)", fontsize=fs)
 
 # ==========================================================
 # Theory
@@ -100,7 +101,7 @@ ax[1].plot(T, dEMv_g, color="tab:orange", linestyle="-", label="EMPPC", **line)
 # Experiments
 # ==========================================================
 
-exp = dict(color=colorexp, markersize=5, lw=lwexp, linestyle="dotted")
+exp = dict(color=colorexp, markersize=msexpt, lw=lwexp, linestyle="dotted")
 ax[0].plot(ESFSMalik019ML[:, 0], ESFSMalik019ML[:, 1] - ESFSMalik019ML[0, 1], marker="^",
            label=r"$\rm{Malik\;} \it{et al.} \theta=0.19ML$ ", **exp)
 ax[0].plot(ESFSHoge025ML[:, 0], ESFSHoge025ML[:, 1] - ESFSHoge025ML[0, 1], marker="s",
@@ -114,8 +115,8 @@ ax[1].plot(ESLWHoge025ML[:, 0], ESLWHoge025ML[:, 1], marker="s", **exp)
 
 leg = dict(frameon=False, ncols=1, handlelength=0.4, markerscale=0.7,
            columnspacing=0.0, handletextpad=0.3, labelspacing=0.2)
-ax[0].legend(fontsize=0.8 * fs, loc=(0.10, 0.05), **leg)
-ax[1].legend(fontsize=0.68 * fs, loc=(0.10, 0.53), **leg)
+ax[0].legend(fontsize=0.8 * fs, loc=(0.08, 0.01), **leg)
+ax[1].legend(fontsize=0.68 * fs, loc=(0.08, 0.56), **leg)
 
 for lab, axi in zip(['(a)', '(b)'], ax.flat):
     axi.text(0.016, 0.95, lab, transform=axi.transAxes, va='top', fontsize=fs)

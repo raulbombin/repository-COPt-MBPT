@@ -3,13 +3,14 @@
 Data and Python scripts that reproduce the figures of
 
 > R. Bombín, I. Fernández Tena, J. I. Juaristi, and M. Alducin,
-> *Nonadiabatic vibrational dynamics of CO on Pt(111) studied with first-principles many-body perturbation theory*.
+> *Nonadiabatic vibrational dynamics of CO on Pt(111) studied with first-principles many-body perturbation theory*,
+> [arXiv:2610.31727](https://arxiv.org/abs/2610.31727).
 
 Reference numbers in brackets, e.g. [24], refer to the reference list of the paper.
 
 ## Requirements and usage
 
-Python 3 with `numpy` and `matplotlib`. Each script can be run from any folder:
+Python 3.11 with `numpy` and `matplotlib`. Each script can be run from any folder:
 
 ```bash
 python fig_phonon_dos.py
@@ -22,7 +23,8 @@ The figures are written to `figures/`.
 ```
 .
 ├── common.py                  shared paths, data loading and plot style
-├── fig_*.py                   one script per figure (see below)
+├── fig_
+.py                   one script per figure (see below)
 ├── data-simulations/          simulation outputs
 │   ├── phonons/
 │   ├── bandstructure/
@@ -79,19 +81,27 @@ The IS linewidth of Crossley and King [26] (θ = 0.50 ML) in Fig. 2 is a single 
 
 ## Simulation outputs (`data-simulations/`)
 
-### `phonons/` and `bandstructure/`
+### `bandstructure/`
+Outputs of Quantum ESPRESSO (PW.X), used for Fig. 7.
 
-Outputs of Quantum ESPRESSO, used for Figs. 1 and 7.
+| File | Content |
+|---|---|
+| `bandstructure/bands.out` | Band energies along Γ–K–M–Γ (`bands.x` output) |
+| `bandstructure/projwfc.dat.projwfc_up` | Projections of the Kohn–Sham states on atomic orbitals (`projwfc.x` output) |
+| `bandstructure/dos.dat` | Electronic DOS |
+| `bandstructure/pdos.pdos_atm#*(C)_*`, `…(O)_*` | DOS projected on the C and O orbitals (`projwfc.x` output) |
+
+### `phonons/`
+
+Outputs of Quantum ESPRESSO (PHonon.x and EPW.x), used for Fig. 1 
 
 | File | Content |
 |---|---|
 | `phonons/COPt.phdos.01.100.000` | Total phonon DOS. Columns used: 0 energy (meV), 1 DOS |
 | `phonons/COPt.phdos_proj` | Projected phonon DOS (one header line). Column 0: energy (meV); columns 9, 10, 58–61 are summed for the CO projection |
 | `phonons/COPt.a2f.01.100.000-clean` | Eliashberg function. Columns used: 0 energy (meV), 2 α²F(ω) |
-| `bandstructure/bands.out` | Band energies along Γ–K–M–Γ (`bands.x` output) |
-| `bandstructure/projwfc.dat.projwfc_up` | Projections of the Kohn–Sham states on atomic orbitals (`projwfc.x` output) |
-| `bandstructure/dos.dat` | Electronic DOS |
-| `bandstructure/pdos.pdos_atm#*(C)_*`, `…(O)_*` | DOS projected on the C and O orbitals (`projwfc.x` output) |
+
+
 
 ### Phonon self-energy calculations
 
@@ -136,3 +146,53 @@ In the thermal runs, Te = Tl = T and the time column is not used.
 #### `IS_TeTl_map_vertex/modesXX-YY_TlNNNNK.dat` — EMPPC term on a (Te, Tl) grid
 
 Each file holds the EMPPC term summed over phonon modes XX to YY, at fixed lattice temperature Tl = NNNN K, as a function of Te. The total EMPPC term at a given Tl is the sum of the five files `modes01-12`, `modes13-24`, `modes25-36`, `modes37-48` and `modes49-60` with that Tl. The columns are those of `modeNN.dat`, with column 1 (Te) as the variable. In `results_first_order_muT.dat` of this folder, column 1 is Te.
+
+
+## Input files for Quantum Espresso package (`input/`)
+
+Input files of the first-principles calculations behind the simulation outputs. The electronic structure and phonons are computed with Quantum ESPRESSO (`pw.x`, `ph.x`). The electron–phonon matrix elements are computed and interpolated with EPW, which calls Wannier90 as a library. The input variables are described in the [`pw.x`](https://www.quantum-espresso.org/Doc/INPUT_PW.html), [`ph.x`](https://www.quantum-espresso.org/Doc/INPUT_PH.html) and [EPW](https://docs.epw-code.org/doc/Inputs.html) documentation.
+
+The pseudopotentials are not included. They are the PSlibrary ultrasoft PBE potentials `Pt.pbe-n-rrkjus_psl.1.0.0.UPF`, `C.pbe-n-rrkjus_psl.0.1.UPF` and `O.pbe-n-rrkjus_psl.0.1.UPF`.
+
+### Workflow
+
+The calculations run in the order below. Each step reads the output of the steps it depends on.
+
+```
+scf ──┬──> nscf ─────────────────────────┬──> epw wannier ──> epw eph ──> epw interp
+      │                                  │                       ▲
+      └──> ph prep ──> ph split ──> ph final ──> save/ ──────────┘
+```
+
+| Step | Input file | Code | Reads | Main output |
+|---|---|---|---|---|
+| 1. scf | `COPt.scf.in` | `pw.x` | pseudopotentials | ground-state charge density and wavefunctions |
+| 2. nscf | `COPt.nscf.in` | `pw.x` | scf | Kohn–Sham states on the uniform k grid used by EPW |
+| 3a. ph prep | `COPt.ph_prep.in` | `ph.x` | scf | displacement patterns and list of irreducible q points |
+| 3b. ph split | `COPt.ph_split_q.in` | `ph.x` | scf, ph prep | dynamical matrix and perturbed potential, one q point per run |
+| 3c. ph final | `COPt.ph_final.in` | `ph.x` | scf, ph prep, all ph split | complete set of dynamical matrices; `save/` folder for EPW |
+| 4a. epw wannier | `COPt.epw.in` | `epw.x` | nscf | Wannier functions (`COPt.ukk`) |
+| 4b. epw eph | `COPt.epw_eph.in` | `epw.x` | nscf, `save/`, `COPt.ukk` | e–ph matrix elements in the Wannier basis (`COPt.epmatwp`) |
+| 4c. epw interp | `COPt.epw_eph_interp.in` | `epw.x` | output of 4b | e–ph matrix elements on the fine k and q grids (`gkk.dat`) |
+
+### scf
+
+- `COPt.scf.in`: ground-state DFT calculation of the relaxed CO/Pt(111) slab. Its output is the starting point of the nscf and phonon calculations.
+
+### nscf
+
+- `COPt.nscf.in`: computes the Kohn–Sham states from the scf charge density on the full uniform k grid required by EPW. The k grid is a multiple of the q grid of the phonon calculation.
+
+### Phonons
+
+The phonons on the coarse q grid are computed in three steps so that each irreducible q point runs as a separate job:
+
+- `COPt.ph_prep.in`: does no linear-response calculation. It only fixes the displacement patterns and the list of irreducible q points, so that all later runs use the same patterns. The variable KKK has to be replaced for the apropiate q-grid
+- `COPt.ph_split_q.in`: one run per irreducible q point, restarting from the prep run. Each run computes the dynamical matrix and the perturbed potential for its q point. The variables KKK and STRQ have to be replaced for the apropiate q-grid size and STRQ q-point number that is to be computed
+- `COPt.ph_final.in`: run in a folder that collects the outputs of the scf, prep and all split runs. It gathers all q points into the complete set of dynamical matrices. The EPW post-processing script `pp.py` then collects the files read by EPW in the `save/` folder. The variable KKK has to be replaced for the apropiate q-grid
+
+### EPW
+
+- `COPt.epw_wannier.in`: Wannierization. Builds the Wannier functions from the nscf states and writes the rotation matrices to `COPt.ukk`. The Wannier-interpolated band structure is compared with the DFT one to check the Wannierization. The variable BANDS has to be provided.
+- `COPt.epw_eph.in`: reads `COPt.ukk`, computes the e–ph matrix elements on the coarse k and q grids, transforms them to the Wannier and localized-phonon basis, and writes them to `COPt.epmatwp`.
+- `COPt.epw_eph_interp.in`: reads `COPt.epmatwp`, interpolates the e–ph matrix elements on the fine k and q grids, and writes them to `gkk.dat`. These matrix elements are summed to give the first-order (Eq. 1) and EMPPC (Eq. 2) self-energies. The variables KKK and QQQ must to be set to the desired k and q grid sizes respectively

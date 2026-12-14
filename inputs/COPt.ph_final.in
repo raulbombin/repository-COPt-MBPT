@@ -1,0 +1,19 @@
+COPt
+&inputph
+prefix = 'COPt',
+fildyn = 'COPt.dyn',
+outdir = './',
+fildvscf = 'dvscf',
+ldisp = .true.,
+niter_ph = 500,
+alpha_mix(1)=0.7,
+alpha_mix(15)=0.5,
+alpha_mix(20)=0.3,
+alpha_mix(60)=0.1,
+diagonalization='cg',
+nq1 = KKK,
+nq2 = KKK,
+nq3 = 1,
+recover=.true.,
+tr2_ph = 1.0d-16
+/

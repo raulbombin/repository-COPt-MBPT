@@ -48,8 +48,9 @@ minfreq, maxfreq = -20, 4
 minwidth, maxwidth = -3, 8
 
 delay = 0.0    # theory
-delayI = 0.3   # Inoue
-delayW = 0.0   # Watanabe
+delayI = 0.3     # Inoue, frequency
+delayWFS = 0.3   # Watanabe, frequency
+delayWLW = delayWFS   # Watanabe, linewidth
 
 exp_style = dict(ms=3, capsize=2, elinewidth=0.8)
 
@@ -84,7 +85,7 @@ ax[1, 0].plot(FO40[:, 0] - delay,
 ax[1, 0].errorbar(exp40inoue[:, 0] + delayI,
                   exp40inoue[:, 1] - exp40inoue[0, 1],
                   yerr=1, fmt='o', label='Inoue (2012)', **exp_style)
-ax[1, 0].errorbar(exp40WatanabeFS[:, 0] + delayW,
+ax[1, 0].errorbar(exp40WatanabeFS[:, 0] + delayWFS,
                   exp40WatanabeFS[:, 1] - exp40WatanabeFS[0, 1],
                   yerr=1, fmt='s', color='tab:red', label='Watanabe (2010)', **exp_style)
 
@@ -95,10 +96,10 @@ ax[1, 1].plot(FO80[:, 0] - delay,
 ax[1, 1].plot(FO80[:, 0] - delay,
               FO80[:, 2] - FO80[0, 2] + EMPPC80[:, 3] - EMPPC80[0, 3],
               color='k', lw=lw_theory, ls='--')
-ax[1, 1].errorbar(exp80inoue[:, 0] + 0.1,
+ax[1, 1].errorbar(exp80inoue[:, 0] + delayI,
                   exp80inoue[:, 1] - exp40inoue[0, 1],
                   yerr=1, fmt='o', **exp_style)
-ax[1, 1].errorbar(exp80WatanabeFS[:, 0] + 0.3,
+ax[1, 1].errorbar(exp80WatanabeFS[:, 0] + delayWFS,
                   exp80WatanabeFS[:, 1] - exp80WatanabeFS[0, 1],
                   yerr=1, fmt='s', color='tab:red', **exp_style)
 
@@ -112,7 +113,7 @@ ax[1, 2].plot(FO130[:, 0] - delay,
 ax[1, 2].errorbar(exp130inoue[:, 0] + delayI,
                   exp130inoue[:, 1] - exp130inoue[0, 1],
                   yerr=1, fmt='o', **exp_style)
-ax[1, 2].errorbar(exp130WatanabeFS[:, 0] + delayW,
+ax[1, 2].errorbar(exp130WatanabeFS[:, 0] + delayWFS,
                   exp130WatanabeFS[:, 1] - exp130WatanabeFS[0, 1],
                   yerr=1, fmt='s', color='tab:red', **exp_style)
 
@@ -123,7 +124,7 @@ ax[2, 0].plot(FO40[:, 0] - delay,
 ax[2, 0].plot(FO40[:, 0] - delay,
               FO40[:, 3] - FO40[0, 3] + EMPPC40[:, 4] - EMPPC40[0, 4],
               color='k', lw=lw_theory, ls='--')
-ax[2, 0].errorbar(exp40WatanabeLW[:, 0] + delayW,
+ax[2, 0].errorbar(exp40WatanabeLW[:, 0] + delayWLW,
                   exp40WatanabeLW[:, 1] - exp40WatanabeLW[0, 1],
                   yerr=0.5, fmt='s', color='tab:red', **exp_style)
 
@@ -133,7 +134,7 @@ ax[2, 1].plot(FO80[:, 0] - delay,
 ax[2, 1].plot(FO80[:, 0] - delay,
               FO80[:, 3] - FO80[0, 3] + EMPPC80[:, 4] - EMPPC80[0, 4],
               color='k', lw=lw_theory, ls='--')
-ax[2, 1].errorbar(exp80WatanabeLW[:, 0] + delayW,
+ax[2, 1].errorbar(exp80WatanabeLW[:, 0] + delayWLW,
                   exp80WatanabeLW[:, 1] - exp80WatanabeLW[0, 1],
                   yerr=0.5, fmt='s', color='tab:red', **exp_style)
 
@@ -143,7 +144,7 @@ ax[2, 2].plot(FO130[:, 0] - delay,
 ax[2, 2].plot(FO130[:, 0] - delay,
               FO130[:, 3] - FO80[0, 3] + EMPPC130[:, 4] - EMPPC130[0, 4],
               color='k', lw=lw_theory, ls='--')
-ax[2, 2].errorbar(exp130WatanabeLW[:, 0] + delayW,
+ax[2, 2].errorbar(exp130WatanabeLW[:, 0] + delayWLW,
                   exp130WatanabeLW[:, 1] - exp130WatanabeLW[0, 1],
                   yerr=0.5, fmt='s', color='tab:red', **exp_style)
 

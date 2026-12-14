@@ -58,6 +58,7 @@ plt.subplots_adjust(hspace=0.0, wspace=0.25)
 
 for a in ax:
     a.tick_params(left=True, right=True, bottom=True, top=True, labelsize=fs)
+    a.tick_params(which="both", direction="in")
 
 ax[0].set_yticks(np.arange(minfreq + 0.5, maxfreq, step=2))
 ax[0].set_ylim(minfreq, maxfreq)
