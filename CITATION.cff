@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite the paper below."
+type: software
+title: "Data and scripts for: Nonadiabatic vibrational dynamics of CO on Pt(111) studied with first-principles many-body perturbation theory"
+abstract: >-
+  Simulation data, experimental data extracted from the literature, Quantum
+  ESPRESSO and EPW input files, and Python scripts that reproduce the figures
+  of the paper "Nonadiabatic vibrational dynamics of CO on Pt(111) studied with
+  first-principles many-body perturbation theory".
+authors:
+  - given-names: "Raúl"
+    family-names: "Bombín"
+    affiliation: "Materials Physics Center (MPC)"
+  - given-names: "Iñaki"
+    family-names: "Fernández Tena"
+  - given-names: "J. Iñaki"
+    family-names: "Juaristi"
+  - given-names: "Maite"
+    family-names: "Alducin"
+repository-code: "https://github.com/raulbombin/repository-COPt-MBPT"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-14"
+keywords:
+  - CO/Pt(111)
+  - electron-phonon coupling
+  - phonon self-energy
+  - nonadiabatic dynamics
+  - EPW
+  - Quantum ESPRESSO
+preferred-citation:
+  type: article
+  title: "Nonadiabatic vibrational dynamics of CO on Pt(111) studied with first-principles many-body perturbation theory"
+  authors:
+    - given-names: "Raúl"
+      family-names: "Bombín"
+    - given-names: "Iñaki"
+      family-names: "Fernández Tena"
+    - given-names: "J. Iñaki"
+      family-names: "Juaristi"
+    - given-names: "Maite"
+      family-names: "Alducin"
+  year: 2026
+  doi: "10.48550/arXiv.2610.31727"
+  url: "https://arxiv.org/abs/2610.31727"
+  identifiers:
+    - type: other
+      value: "arXiv:2610.31727"
+      description: "arXiv preprint"

@@ -1,0 +1,30 @@
+## Experimental data (`data-exps/`)
+
+The first column is the time delay (ps) for the pump-probe data and the temperature (K) for the thermal data. The second column is the IS or ES frequency or linewidth (cm⁻¹). For the frequency, the scripts plot the change with respect to the first point of each file.
+
+| File | Quantity | Conditions | Reference | Used in |
+|---|---|---|---|---|
+| `inoue-FS-30-40Jm2.dat` | IS frequency vs. time | F = 40 J/m² | Inoue *et al.* [25] | Fig. 4 |
+| `inoue-FS-50-80Jm2.dat` | IS frequency vs. time | F = 80 J/m² | Inoue *et al.* [25] | Fig. 4 |
+| `inoue-FS-90-130Jm2.dat` | IS frequency vs. time | F = 130 J/m² | Inoue *et al.* [25] | Fig. 4 |
+| `watanabe-FS-40Jm2.dat` | IS frequency vs. time | F = 40 J/m² | Watanabe *et al.* [24] | Fig. 4 |
+| `Watanabe-FS-80Jm2.dat` | IS frequency vs. time | F = 80 J/m² | Watanabe *et al.* [24] | Fig. 4 |
+| `Watanabe-FS-130Jm2.dat` | IS frequency vs. time | F = 130 J/m² | Watanabe *et al.* [24] | Fig. 4 |
+| `watanabe-LW-40Jm2.dat` | IS linewidth vs. time | F = 40 J/m² | Watanabe *et al.* [24] | Fig. 4 |
+| `watanabe-LW-80Jm2.dat` | IS linewidth vs. time | F = 80 J/m² | Watanabe *et al.* [24] | Fig. 4 |
+| `watanabe-LW-130Jm2.dat` | IS linewidth vs. time | F = 130 J/m² | Watanabe *et al.* [24] | Fig. 4 |
+| `Exp-IS-FS-Schweizer-0.50ML.dat` | IS frequency vs. T | θ = 0.50 ML | Schweizer *et al.* [11] | Fig. 2 |
+| `Exp-IS-LW-Schweizer-0.50ML.dat` | IS linewidth vs. T | θ = 0.50 ML | Schweizer *et al.* [11] | Fig. 2 |
+| `Exp-IS-FS-Roeterdink-0.05ML.dat` | IS frequency vs. T | θ = 0.05 ML | Roeterdink *et al.* [16] | Fig. 2 |
+| `Exp-IS-FS-Roeterdink-0.20ML.dat` | IS frequency vs. T | θ = 0.20 ML | Roeterdink *et al.* [16] | Fig. 2 |
+| `Exp-IS-FS-Roeterdink-0.5ML.dat` | IS frequency vs. T | θ = 0.50 ML | Roeterdink *et al.* [16] | Fig. 2 |
+| `Exp-IS-LW-Roeterdink-0.05ML.dat` | IS linewidth vs. T | θ = 0.05 ML | Roeterdink *et al.* [16] | Fig. 2 |
+| `Exp-IS-LW-Roeterdink-020ML.dat` | IS linewidth vs. T | θ = 0.20 ML | Roeterdink *et al.* [16] | Fig. 2 |
+| `Exp-ES-FS-Malik-0.19ML.dat` | ES frequency vs. T | θ = 0.19 ML | Malik and Trenary [27] | Fig. 3 |
+| `Exp-ES-LW-Malik-0.19ML.dat` | ES linewidth vs. T | θ = 0.19 ML | Malik and Trenary [27] | Fig. 3 |
+| `Exp-ES-FS-Hoge-0.25ML.dat` | ES frequency vs. T | θ = 0.25 ML | Hoge *et al.* [28] | Fig. 3 |
+| `Exp-ES-LW-Hoge-0.25ML.dat` | ES linewidth vs. T | θ = 0.25 ML | Hoge *et al.* [28] | Fig. 3 |
+
+The IS linewidth of Crossley and King [26] (θ = 0.50 ML) in Fig. 2 is a single point, (T, γ) = (325 K, 6 cm⁻¹), written directly in `fig_thermal_IS.py`.
+
+The files in `data-exps/` were extracted from the publications cited above and are included only to reproduce the figures. They are not covered by the MIT license of this repository (see `LICENSE`) and remain subject to the terms of the original publications.
