@@ -48,7 +48,7 @@ The figures are written to `figures/`.
 | Fig. 6 | `fig_TeTl.py` | `COPt111-TeTl.pdf` | NC and EMPPC contributions to the IS mode as a function of Te, for several Tl |
 | Fig. 7 | `fig_bandstructure.py` | `bandstructure-COPt.pdf` | Electronic DOS and band structure with CO character |
 
-`common.py` is imported by all scripts. It defines the data paths, the phonon modes included in the EMPPC sum (`EMPPC_MODES`: modes 8–11 and 13–60), the function that reads and sums the simulation outputs, and the plot style.
+`common.py` is imported by all scripts. It defines the data paths, the phonon modes included in the EMPPC sum (`EMPPC_MODES`: modes 8–11 and 13–60), the function that reads and sums the simulation outputs, and the plot style. We do not include acoustic modes (1-3) and slab shear modes (4-7) and slab stretch mode (12)
 
 ## Experimental data (`data-exps/`)
 
