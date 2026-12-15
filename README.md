@@ -23,8 +23,7 @@ The figures are written to `figures/`.
 ```
 .
 ├── common.py                  shared paths, data loading and plot style
-├── fig_
-.py                   one script per figure (see below)
+├── fig_*.py                   one script per figure (see below)
 ├── data-simulations/          simulation outputs
 │   ├── phonons/
 │   ├── bandstructure/
@@ -43,12 +42,12 @@ The figures are written to `figures/`.
 | Fig. 1 | `fig_phonon_dos.py` | `phonondos.pdf` | Phonon DOS with its CO projection, and Eliashberg function |
 | Fig. 2 | `fig_thermal_IS.py` | `COPt111-heat.pdf` | Temperature dependence of the IS mode frequency shift and linewidth |
 | Fig. 3 | `fig_thermal_ES.py` | `COPt111-heatES.pdf` | Temperature dependence of the ES mode frequency shift and linewidth |
-| Fig. 4 | `fig_panel_comparison_exp.py` | `panel-comparison-exp-COPt111.pdf` | Transient IS changes after the laser pulse, theory vs. experiment |
+| Fig. 4 | `fig_panel_comparison_exp-COPt111.py` | `panel-comparison-exp-COPt111.pdf` | Transient IS changes after the laser pulse, theory vs. experiment |
 | Fig. 5 | `fig_panel_theo.py` | `panel-THEO-COPt111.pdf` | Transient IS changes split into first-order NC and EMPPC terms |
 | Fig. 6 | `fig_TeTl.py` | `COPt111-TeTl.pdf` | NC and EMPPC contributions to the IS mode as a function of Te, for several Tl |
 | Fig. 7 | `fig_bandstructure.py` | `bandstructure-COPt.pdf` | Electronic DOS and band structure with CO character |
 
-`common.py` is imported by all scripts. It defines the data paths, the phonon modes included in the EMPPC sum (`EMPPC_MODES`: modes 8–11 and 13–60), the function that reads and sums the simulation outputs, and the plot style. We do not include acoustic modes (1-3) and slab shear modes (4-7) and slab stretch mode (12)
+`common.py` is imported by all scripts. It defines the data paths, the phonon modes included in the EMPPC sum (`EMPPC_MODES`: modes 8–11 and 13–60), the function that reads and sums the simulation outputs, and the plot style. The acoustic modes (1–3), the slab shear modes (4–7) and the slab stretch mode (12) are not included in the EMPPC sum.
 
 ## Experimental data (`data-exps/`)
 
@@ -93,7 +92,7 @@ Outputs of Quantum ESPRESSO (PW.X), used for Fig. 7.
 
 ### `phonons/`
 
-Outputs of Quantum ESPRESSO (PHonon.x and EPW.x), used for Fig. 1 
+Outputs of Quantum ESPRESSO (PH.x and EPW.x), used for Fig. 1 
 
 | File | Content |
 |---|---|
@@ -145,10 +144,10 @@ In the thermal runs, Te = Tl = T and the time column is not used.
 
 #### `IS_TeTl_map_vertex/modesXX-YY_TlNNNNK.dat` — EMPPC term on a (Te, Tl) grid
 
-Each file holds the EMPPC term summed over phonon modes XX to YY, at fixed lattice temperature Tl = NNNN K, as a function of Te. The total EMPPC term at a given Tl is the sum of the five files `modes01-12`, `modes13-24`, `modes25-36`, `modes37-48` and `modes49-60` with that Tl. The columns are those of `modeNN.dat`, with column 1 (Te) as the variable. In `results_first_order_muT.dat` of this folder, column 1 is Te.
+Each file holds the EMPPC term summed over phonon modes XX to YY, at fixed lattice temperature Tl = NNNN K, as a function of Te. The total EMPPC term at a given Tl is the sum of the five files  with that Tl. The columns are those of `modeNN.dat`, with column 1 (Te) as the variable. In `results_first_order_muT.dat` of this folder, column 1 is Te.
 
 
-## Input files for Quantum Espresso package (`input/`)
+## Input files for Quantum ESPRESSO package (`inputs/`)
 
 Input files of the first-principles calculations behind the simulation outputs. The electronic structure and phonons are computed with Quantum ESPRESSO (`pw.x`, `ph.x`). The electron–phonon matrix elements are computed and interpolated with EPW, which calls Wannier90 as a library. The input variables are described in the [`pw.x`](https://www.quantum-espresso.org/Doc/INPUT_PW.html), [`ph.x`](https://www.quantum-espresso.org/Doc/INPUT_PH.html) and [EPW](https://docs.epw-code.org/doc/Inputs.html) documentation.
 
@@ -171,7 +170,7 @@ scf ──┬──> nscf ──────────────────
 | 3a. ph prep | `COPt.ph_prep.in` | `ph.x` | scf | displacement patterns and list of irreducible q points |
 | 3b. ph split | `COPt.ph_split_q.in` | `ph.x` | scf, ph prep | dynamical matrix and perturbed potential, one q point per run |
 | 3c. ph final | `COPt.ph_final.in` | `ph.x` | scf, ph prep, all ph split | complete set of dynamical matrices; `save/` folder for EPW |
-| 4a. epw wannier | `COPt.epw.in` | `epw.x` | nscf | Wannier functions (`COPt.ukk`) |
+| 4a. epw wannier | `COPt.epw_wannier.in` | `epw.x` | nscf | Wannier functions (`COPt.ukk`) |
 | 4b. epw eph | `COPt.epw_eph.in` | `epw.x` | nscf, `save/`, `COPt.ukk` | e–ph matrix elements in the Wannier basis (`COPt.epmatwp`) |
 | 4c. epw interp | `COPt.epw_eph_interp.in` | `epw.x` | output of 4b | e–ph matrix elements on the fine k and q grids (`gkk.dat`) |
 
@@ -187,9 +186,9 @@ scf ──┬──> nscf ──────────────────
 
 The phonons on the coarse q grid are computed in three steps so that each irreducible q point runs as a separate job:
 
-- `COPt.ph_prep.in`: does no linear-response calculation. It only fixes the displacement patterns and the list of irreducible q points, so that all later runs use the same patterns. The variable KKK has to be replaced for the apropiate q-grid
-- `COPt.ph_split_q.in`: one run per irreducible q point, restarting from the prep run. Each run computes the dynamical matrix and the perturbed potential for its q point. The variables KKK and STRQ have to be replaced for the apropiate q-grid size and STRQ q-point number that is to be computed
-- `COPt.ph_final.in`: run in a folder that collects the outputs of the scf, prep and all split runs. It gathers all q points into the complete set of dynamical matrices. The EPW post-processing script `pp.py` then collects the files read by EPW in the `save/` folder. The variable KKK has to be replaced for the apropiate q-grid
+- `COPt.ph_prep.in`: does no linear-response calculation. It only fixes the displacement patterns and the list of irreducible q points, so that all later runs use the same patterns. The variable KKK has to be replaced for the apropriate q-grid
+- `COPt.ph_split_q.in`: one run per irreducible q point, restarting from the prep run. Each run computes the dynamical matrix and the perturbed potential for its q point. The variables KKK and STRQ have to be replaced for the apropriate q-grid size and STRQ q-point number that is to be computed
+- `COPt.ph_final.in`: run in a folder that collects the outputs of the scf, prep and all split runs. It gathers all q points into the complete set of dynamical matrices. The EPW post-processing script `pp.py` then collects the files read by EPW in the `save/` folder. The variable KKK has to be replaced for the apropriate q-grid
 
 ### EPW
 
