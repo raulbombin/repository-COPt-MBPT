@@ -1,17 +1,9 @@
 # new file <- original file (relative to source folder)
 IS_laser_F040_novertex/results_first_order_muT.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes49-60/results_first_order_muT.dat  (column 2 removed)
-IS_laser_F040_novertex/mode01.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes01-12/mode01.dat
-IS_laser_F040_novertex/mode02.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes01-12/mode02.dat
-IS_laser_F040_novertex/mode03.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes01-12/mode03.dat
-IS_laser_F040_novertex/mode04.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes01-12/mode04.dat
-IS_laser_F040_novertex/mode05.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes01-12/mode05.dat
-IS_laser_F040_novertex/mode06.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes01-12/mode06.dat
-IS_laser_F040_novertex/mode07.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes01-12/mode07.dat
 IS_laser_F040_novertex/mode08.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes01-12/mode08.dat
 IS_laser_F040_novertex/mode09.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes01-12/mode09.dat
 IS_laser_F040_novertex/mode10.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes01-12/mode10.dat
 IS_laser_F040_novertex/mode11.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes01-12/mode11.dat
-IS_laser_F040_novertex/mode12.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes01-12/mode12.dat
 IS_laser_F040_novertex/mode13.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes13-24/mode01.dat
 IS_laser_F040_novertex/mode14.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes13-24/mode02.dat
 IS_laser_F040_novertex/mode15.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes13-24/mode03.dat
@@ -61,18 +53,10 @@ IS_laser_F040_novertex/mode58.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_
 IS_laser_F040_novertex/mode59.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes49-60/mode11.dat
 IS_laser_F040_novertex/mode60.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40/results_modes49-60/mode12.dat
 IS_laser_F040_vertex/results_first_order_muT.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes49-60/results_first_order_muT.dat  (column 2 removed)
-IS_laser_F040_vertex/mode01.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes01-12/mode01.dat
-IS_laser_F040_vertex/mode02.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes01-12/mode02.dat
-IS_laser_F040_vertex/mode03.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes01-12/mode03.dat
-IS_laser_F040_vertex/mode04.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes01-12/mode04.dat
-IS_laser_F040_vertex/mode05.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes01-12/mode05.dat
-IS_laser_F040_vertex/mode06.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes01-12/mode06.dat
-IS_laser_F040_vertex/mode07.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes01-12/mode07.dat
 IS_laser_F040_vertex/mode08.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes01-12/mode08.dat
 IS_laser_F040_vertex/mode09.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes01-12/mode09.dat
 IS_laser_F040_vertex/mode10.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes01-12/mode10.dat
 IS_laser_F040_vertex/mode11.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes01-12/mode11.dat
-IS_laser_F040_vertex/mode12.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes01-12/mode12.dat
 IS_laser_F040_vertex/mode13.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes13-24/mode01.dat
 IS_laser_F040_vertex/mode14.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes13-24/mode02.dat
 IS_laser_F040_vertex/mode15.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes13-24/mode03.dat
@@ -122,18 +106,10 @@ IS_laser_F040_vertex/mode58.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Li
 IS_laser_F040_vertex/mode59.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes49-60/mode11.dat
 IS_laser_F040_vertex/mode60.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_40-vertex/results_modes49-60/mode12.dat
 IS_laser_F080_novertex/results_first_order_muT.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes49-60/results_first_order_muT.dat  (column 2 removed)
-IS_laser_F080_novertex/mode01.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes01-12/mode01.dat
-IS_laser_F080_novertex/mode02.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes01-12/mode02.dat
-IS_laser_F080_novertex/mode03.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes01-12/mode03.dat
-IS_laser_F080_novertex/mode04.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes01-12/mode04.dat
-IS_laser_F080_novertex/mode05.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes01-12/mode05.dat
-IS_laser_F080_novertex/mode06.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes01-12/mode06.dat
-IS_laser_F080_novertex/mode07.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes01-12/mode07.dat
 IS_laser_F080_novertex/mode08.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes01-12/mode08.dat
 IS_laser_F080_novertex/mode09.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes01-12/mode09.dat
 IS_laser_F080_novertex/mode10.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes01-12/mode10.dat
 IS_laser_F080_novertex/mode11.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes01-12/mode11.dat
-IS_laser_F080_novertex/mode12.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes01-12/mode12.dat
 IS_laser_F080_novertex/mode13.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes13-24/mode01.dat
 IS_laser_F080_novertex/mode14.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes13-24/mode02.dat
 IS_laser_F080_novertex/mode15.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes13-24/mode03.dat
@@ -183,18 +159,10 @@ IS_laser_F080_novertex/mode58.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_
 IS_laser_F080_novertex/mode59.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes49-60/mode11.dat
 IS_laser_F080_novertex/mode60.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80/results_modes49-60/mode12.dat
 IS_laser_F080_vertex/results_first_order_muT.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes49-60/results_first_order_muT.dat  (column 2 removed)
-IS_laser_F080_vertex/mode01.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes01-12/mode01.dat
-IS_laser_F080_vertex/mode02.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes01-12/mode02.dat
-IS_laser_F080_vertex/mode03.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes01-12/mode03.dat
-IS_laser_F080_vertex/mode04.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes01-12/mode04.dat
-IS_laser_F080_vertex/mode05.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes01-12/mode05.dat
-IS_laser_F080_vertex/mode06.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes01-12/mode06.dat
-IS_laser_F080_vertex/mode07.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes01-12/mode07.dat
 IS_laser_F080_vertex/mode08.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes01-12/mode08.dat
 IS_laser_F080_vertex/mode09.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes01-12/mode09.dat
 IS_laser_F080_vertex/mode10.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes01-12/mode10.dat
 IS_laser_F080_vertex/mode11.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes01-12/mode11.dat
-IS_laser_F080_vertex/mode12.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes01-12/mode12.dat
 IS_laser_F080_vertex/mode13.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes13-24/mode01.dat
 IS_laser_F080_vertex/mode14.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes13-24/mode02.dat
 IS_laser_F080_vertex/mode15.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes13-24/mode03.dat
@@ -244,18 +212,10 @@ IS_laser_F080_vertex/mode58.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Li
 IS_laser_F080_vertex/mode59.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes49-60/mode11.dat
 IS_laser_F080_vertex/mode60.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_80-vertex/results_modes49-60/mode12.dat
 IS_laser_F130_novertex/results_first_order_muT.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes49-60/results_first_order_muT.dat  (column 2 removed)
-IS_laser_F130_novertex/mode01.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes01-12/mode01.dat
-IS_laser_F130_novertex/mode02.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes01-12/mode02.dat
-IS_laser_F130_novertex/mode03.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes01-12/mode03.dat
-IS_laser_F130_novertex/mode04.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes01-12/mode04.dat
-IS_laser_F130_novertex/mode05.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes01-12/mode05.dat
-IS_laser_F130_novertex/mode06.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes01-12/mode06.dat
-IS_laser_F130_novertex/mode07.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes01-12/mode07.dat
 IS_laser_F130_novertex/mode08.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes01-12/mode08.dat
 IS_laser_F130_novertex/mode09.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes01-12/mode09.dat
 IS_laser_F130_novertex/mode10.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes01-12/mode10.dat
 IS_laser_F130_novertex/mode11.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes01-12/mode11.dat
-IS_laser_F130_novertex/mode12.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes01-12/mode12.dat
 IS_laser_F130_novertex/mode13.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes13-24/mode01.dat
 IS_laser_F130_novertex/mode14.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes13-24/mode02.dat
 IS_laser_F130_novertex/mode15.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes13-24/mode03.dat
@@ -305,18 +265,10 @@ IS_laser_F130_novertex/mode58.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_
 IS_laser_F130_novertex/mode59.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes49-60/mode11.dat
 IS_laser_F130_novertex/mode60.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130/results_modes49-60/mode12.dat
 IS_laser_F130_vertex/results_first_order_muT.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes49-60/results_first_order_muT.dat  (column 2 removed)
-IS_laser_F130_vertex/mode01.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes01-12/mode01.dat
-IS_laser_F130_vertex/mode02.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes01-12/mode02.dat
-IS_laser_F130_vertex/mode03.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes01-12/mode03.dat
-IS_laser_F130_vertex/mode04.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes01-12/mode04.dat
-IS_laser_F130_vertex/mode05.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes01-12/mode05.dat
-IS_laser_F130_vertex/mode06.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes01-12/mode06.dat
-IS_laser_F130_vertex/mode07.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes01-12/mode07.dat
 IS_laser_F130_vertex/mode08.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes01-12/mode08.dat
 IS_laser_F130_vertex/mode09.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes01-12/mode09.dat
 IS_laser_F130_vertex/mode10.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes01-12/mode10.dat
 IS_laser_F130_vertex/mode11.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes01-12/mode11.dat
-IS_laser_F130_vertex/mode12.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes01-12/mode12.dat
 IS_laser_F130_vertex/mode13.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes13-24/mode01.dat
 IS_laser_F130_vertex/mode14.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes13-24/mode02.dat
 IS_laser_F130_vertex/mode15.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes13-24/mode03.dat
@@ -366,18 +318,10 @@ IS_laser_F130_vertex/mode58.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Li
 IS_laser_F130_vertex/mode59.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes49-60/mode11.dat
 IS_laser_F130_vertex/mode60.dat	<-	results_EPW_ephinterp18_kf12qf12_lasertemp_Lin_130-vertex/results_modes49-60/mode12.dat
 IS_thermal_novertex/results_first_order_muT.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes49-60/results_first_order_muT.dat  (column 2 removed)
-IS_thermal_novertex/mode01.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode01.dat
-IS_thermal_novertex/mode02.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode02.dat
-IS_thermal_novertex/mode03.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode03.dat
-IS_thermal_novertex/mode04.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode04.dat
-IS_thermal_novertex/mode05.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode05.dat
-IS_thermal_novertex/mode06.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode06.dat
-IS_thermal_novertex/mode07.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode07.dat
 IS_thermal_novertex/mode08.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode08.dat
 IS_thermal_novertex/mode09.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode09.dat
 IS_thermal_novertex/mode10.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode10.dat
 IS_thermal_novertex/mode11.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode11.dat
-IS_thermal_novertex/mode12.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode12.dat
 IS_thermal_novertex/mode13.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes13-24/mode01.dat
 IS_thermal_novertex/mode14.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes13-24/mode02.dat
 IS_thermal_novertex/mode15.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes13-24/mode03.dat
@@ -427,18 +371,10 @@ IS_thermal_novertex/mode58.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertem
 IS_thermal_novertex/mode59.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes49-60/mode11.dat
 IS_thermal_novertex/mode60.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat/results_modes49-60/mode12.dat
 IS_thermal_vertex/results_first_order_muT.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes49-60/results_first_order_muT.dat  (column 2 removed)
-IS_thermal_vertex/mode01.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode01.dat
-IS_thermal_vertex/mode02.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode02.dat
-IS_thermal_vertex/mode03.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode03.dat
-IS_thermal_vertex/mode04.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode04.dat
-IS_thermal_vertex/mode05.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode05.dat
-IS_thermal_vertex/mode06.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode06.dat
-IS_thermal_vertex/mode07.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode07.dat
 IS_thermal_vertex/mode08.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode08.dat
 IS_thermal_vertex/mode09.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode09.dat
 IS_thermal_vertex/mode10.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode10.dat
 IS_thermal_vertex/mode11.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode11.dat
-IS_thermal_vertex/mode12.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode12.dat
 IS_thermal_vertex/mode13.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes13-24/mode01.dat
 IS_thermal_vertex/mode14.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes13-24/mode02.dat
 IS_thermal_vertex/mode15.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes13-24/mode03.dat
@@ -488,18 +424,10 @@ IS_thermal_vertex/mode58.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps
 IS_thermal_vertex/mode59.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes49-60/mode11.dat
 IS_thermal_vertex/mode60.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_lasertemps_Tiheat-vertex/results_modes49-60/mode12.dat
 ES_thermal_novertex/results_first_order_muT.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes49-60/results_first_order_muT.dat  (column 2 removed)
-ES_thermal_novertex/mode01.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode01.dat
-ES_thermal_novertex/mode02.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode02.dat
-ES_thermal_novertex/mode03.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode03.dat
-ES_thermal_novertex/mode04.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode04.dat
-ES_thermal_novertex/mode05.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode05.dat
-ES_thermal_novertex/mode06.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode06.dat
-ES_thermal_novertex/mode07.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode07.dat
 ES_thermal_novertex/mode08.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode08.dat
 ES_thermal_novertex/mode09.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode09.dat
 ES_thermal_novertex/mode10.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode10.dat
 ES_thermal_novertex/mode11.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode11.dat
-ES_thermal_novertex/mode12.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes01-12/mode12.dat
 ES_thermal_novertex/mode13.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes13-24/mode01.dat
 ES_thermal_novertex/mode14.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes13-24/mode02.dat
 ES_thermal_novertex/mode15.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes13-24/mode03.dat
@@ -549,18 +477,10 @@ ES_thermal_novertex/mode58.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertem
 ES_thermal_novertex/mode59.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes49-60/mode11.dat
 ES_thermal_novertex/mode60.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat/results_modes49-60/mode12.dat
 ES_thermal_vertex/results_first_order_muT.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes49-60/results_first_order_muT.dat  (column 2 removed)
-ES_thermal_vertex/mode01.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode01.dat
-ES_thermal_vertex/mode02.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode02.dat
-ES_thermal_vertex/mode03.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode03.dat
-ES_thermal_vertex/mode04.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode04.dat
-ES_thermal_vertex/mode05.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode05.dat
-ES_thermal_vertex/mode06.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode06.dat
-ES_thermal_vertex/mode07.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode07.dat
 ES_thermal_vertex/mode08.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode08.dat
 ES_thermal_vertex/mode09.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode09.dat
 ES_thermal_vertex/mode10.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode10.dat
 ES_thermal_vertex/mode11.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode11.dat
-ES_thermal_vertex/mode12.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes01-12/mode12.dat
 ES_thermal_vertex/mode13.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes13-24/mode01.dat
 ES_thermal_vertex/mode14.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes13-24/mode02.dat
 ES_thermal_vertex/mode15.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_lasertemps_Tiheat-vertex/results_modes13-24/mode03.dat
@@ -676,18 +596,10 @@ IS_TeTl_map_vertex/modes49-60_Tl1100K.dat	<-	results_EPW_ephinterp18nup12_kf12qf
 IS_TeTl_map_vertex/modes49-60_Tl1200K.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_tempsTeTl/results_modes49-60/mode12.dat
 IS_TeTl_map_vertex/modes49-60_Tl1300K.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_tempsTeTl/results_modes49-60/mode13.dat
 IS_voltage_vertex/results_first_order_muT.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes49-60/results_first_order_muT.dat  (column 2 removed)
-IS_voltage_vertex/mode01.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes01-12/mode01.dat
-IS_voltage_vertex/mode02.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes01-12/mode02.dat
-IS_voltage_vertex/mode03.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes01-12/mode03.dat
-IS_voltage_vertex/mode04.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes01-12/mode04.dat
-IS_voltage_vertex/mode05.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes01-12/mode05.dat
-IS_voltage_vertex/mode06.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes01-12/mode06.dat
-IS_voltage_vertex/mode07.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes01-12/mode07.dat
 IS_voltage_vertex/mode08.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes01-12/mode08.dat
 IS_voltage_vertex/mode09.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes01-12/mode09.dat
 IS_voltage_vertex/mode10.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes01-12/mode10.dat
 IS_voltage_vertex/mode11.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes01-12/mode11.dat
-IS_voltage_vertex/mode12.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes01-12/mode12.dat
 IS_voltage_vertex/mode13.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes13-24/mode01.dat
 IS_voltage_vertex/mode14.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes13-24/mode02.dat
 IS_voltage_vertex/mode15.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes13-24/mode03.dat
@@ -737,18 +649,10 @@ IS_voltage_vertex/mode58.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-ve
 IS_voltage_vertex/mode59.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes49-60/mode11.dat
 IS_voltage_vertex/mode60.dat	<-	results_EPW_ephinterp18nup12_kf12qf12_voltage-vertex/results_modes49-60/mode12.dat
 ES_voltage_vertex/results_first_order_muT.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes49-60/results_first_order_muT.dat  (column 2 removed)
-ES_voltage_vertex/mode01.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes01-12/mode01.dat
-ES_voltage_vertex/mode02.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes01-12/mode02.dat
-ES_voltage_vertex/mode03.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes01-12/mode03.dat
-ES_voltage_vertex/mode04.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes01-12/mode04.dat
-ES_voltage_vertex/mode05.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes01-12/mode05.dat
-ES_voltage_vertex/mode06.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes01-12/mode06.dat
-ES_voltage_vertex/mode07.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes01-12/mode07.dat
 ES_voltage_vertex/mode08.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes01-12/mode08.dat
 ES_voltage_vertex/mode09.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes01-12/mode09.dat
 ES_voltage_vertex/mode10.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes01-12/mode10.dat
 ES_voltage_vertex/mode11.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes01-12/mode11.dat
-ES_voltage_vertex/mode12.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes01-12/mode12.dat
 ES_voltage_vertex/mode13.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes13-24/mode01.dat
 ES_voltage_vertex/mode14.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes13-24/mode02.dat
 ES_voltage_vertex/mode15.dat	<-	results_EPW_ephinterp18nup11_kf12qf12_voltage-vertex/results_modes13-24/mode03.dat
